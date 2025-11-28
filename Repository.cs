@@ -1,9 +1,8 @@
 ﻿using System;
 using System.Data.Common;
 using Microsoft.EntityFrameworkCore;
-using ProjetoGuisso1;
 
-namespace ProjetoSistemaAna
+
 {
     public class Repository : DbContext
     {
