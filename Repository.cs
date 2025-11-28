@@ -3,6 +3,9 @@ using System.Data.Common;
 using Microsoft.EntityFrameworkCore;
 
 
+
+
+namespace ProjetoGuisso1
 {
     public class Repository : DbContext
     {
@@ -11,7 +14,9 @@ using Microsoft.EntityFrameworkCore;
 
         public DbSet<Usuario> Usuarios { get; set; }
         public DbSet<Credencial> Credenciais { get; set; }
-
+        public DbSet<Cliente> Clientes { get; set; }
+        public DbSet<Pagamento> Pagamentos { get; set; }
+        public DbSet<Compra> Compras { get; set; }
         public Repository()
         {
             if (Database.EnsureCreated())

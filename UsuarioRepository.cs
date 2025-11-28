@@ -1,6 +1,6 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore;
-using ProjetoSistemaAna;
+
 
 namespace ProjetoGuisso1
 {
